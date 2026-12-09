@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>口dark迷ag 的收藏夹人格图鉴 · 抖音研究报告</title>
+<style>
+:root{
+  --ink:#2B2540;
+  --paper:#FFF9F2;
+  --pink:#FF8FB1;
+  --pink-soft:#FFE0EA;
+  --mint:#6FD6B8;
+  --mint-soft:#DDF7EE;
+  --sky:#7DB9FF;
+  --sky-soft:#E2EEFF;
+  --lemon:#FFD25E;
+  --lemon-soft:#FFF4D2;
+  --lilac:#B9A2FF;
+  --lilac-soft:#ECE6FF;
+  --peach:#FFB38A;
+  --white:#fff;
+  --shadow: 7px 7px 0 var(--ink);
+  --shadow-sm: 4px 4px 0 var(--ink);
+  --radius: 22px;
+  --font: "Yuanti SC","YouYuan","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  --font-num: "Arial Rounded MT Bold","SF Pro Rounded","Yuanti SC","PingFang SC",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font);
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+.bg-dots{
+  position:fixed;inset:0;z-index:-1;
+  background-image:radial-gradient(rgba(255,143,177,.20) 2px,transparent 2.6px);
+  background-size:20px 20px;
+}
+.bg-dots::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(255,249,242,.75),rgba(255,249,242,.55) 40%,rgba(255,249,242,.8));
+}
+.progress{
+  position:fixed;top:0;left:0;height:8px;width:0;z-index:120;
+  background:repeating-linear-gradient(45deg,var(--pink) 0 12px,var(--lemon) 12px 24px);
+  border-bottom:3px solid var(--ink);
+}
+
+/* ---------- 导航贴纸 ---------- */
+nav.stickers{
+  position:sticky;top:14px;z-index:100;
+  display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+  padding:0 16px;margin:14px 0 0;
+}
+nav.stickers a{
+  font-size:13px;font-weight:800;text-decoration:none;color:var(--ink);
+  background:var(--white);border:3px solid var(--ink);border-radius:999px;
+  padding:5px 14px;box-shadow:var(--shadow-sm);
+  transition:transform .15s, box-shadow .15s;
+}
+nav.stickers a:nth-child(1){background:var(--pink-soft)}
+nav.stickers a:nth-child(2){background:var(--mint-soft)}
+nav.stickers a:nth-child(3){background:var(--sky-soft)}
+nav.stickers a:nth-child(4){background:var(--lemon-soft)}
+nav.stickers a:nth-child(5){background:var(--lilac-soft)}
+nav.stickers a:nth-child(6){background:var(--pink-soft)}
+nav.stickers a:hover{transform:translate(-2px,-2px) rotate(-2deg);box-shadow:6px 6px 0 var(--ink)}
+
+/* ---------- 通用 ---------- */
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{margin:64px auto;max-width:1080px;padding:0 20px}
+.card{
+  background:var(--white);border:4px solid var(--ink);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:24px;position:relative;
+}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:22px;flex-wrap:wrap}
+.ep-no{
+  font-family:var(--font-num);font-weight:900;font-size:15px;letter-spacing:.5px;
+  background:var(--ink);color:var(--lemon);border-radius:12px;padding:4px 12px;
+  transform:rotate(-3deg);display:inline-block;
+}
+.sec-head h2{font-size:30px;font-weight:900;letter-spacing:1px}
+.sec-head .sub{font-size:14px;opacity:.72;font-weight:700}
+.halftone{
+  background-image:radial-gradient(rgba(43,37,64,.10) 1.6px,transparent 2px);
+  background-size:12px 12px;
+}
+.reveal{opacity:0;transform:translateY(26px) rotate(-1.2deg);transition:opacity .55s ease,transform .65s cubic-bezier(.2,.9,.3,1.25)}
+.reveal.in{opacity:1;transform:none}
+.bubble{
+  position:relative;background:var(--white);border:4px solid var(--ink);
+  border-radius:20px;padding:14px 18px;font-weight:700;font-size:15px;
+}
+.bubble::before{
+  content:"";position:absolute;left:34px;bottom:-17px;width:0;height:0;
+  border-left:12px solid transparent;border-right:12px solid transparent;
+  border-top:18px solid var(--ink);
+}
+.bubble::after{
+  content:"";position:absolute;left:38px;bottom:-9px;width:0;height:0;
+  border-left:8px solid transparent;border-right:8px solid transparent;
+  border-top:12px solid var(--white);
+}
+.tag{
+  display:inline-block;border:3px solid var(--ink);border-radius:999px;
+  padding:3px 12px;font-size:13px;font-weight:800;background:var(--white);
+  box-shadow:3px 3px 0 var(--ink);
+}
+.hl{background:linear-gradient(transparent 62%,var(--lemon) 62%);font-weight:900}
+.num{font-family:var(--font-num);font-weight:900}
+
+/* ---------- 封面 ---------- */
+.cover{margin:34px auto 0;max-width:1080px;padding:0 20px}
+.cover-card{
+  background:linear-gradient(135deg,#FFE1EC 0%,#FFF2D0 52%,#DCEEFF 100%);
+  border:5px solid var(--ink);border-radius:34px;box-shadow:11px 11px 0 var(--ink);
+  padding:38px 38px 30px;position:relative;overflow:hidden;
+}
+.cover-card::before{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(43,37,64,.09) 2px,transparent 2.4px);
+  background-size:16px 16px;pointer-events:none;
+}
+.ribbon{
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--ink);color:var(--white);border-radius:999px;
+  padding:6px 18px;font-weight:900;font-size:14px;letter-spacing:2px;
+  position:relative;z-index:2;
+}
+.ribbon b{color:var(--lemon);font-family:var(--font-num)}
+.cover-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:24px;align-items:center;margin-top:22px;position:relative;z-index:2}
+.cover h1{
+  font-size:52px;line-height:1.18;font-weight:900;letter-spacing:2px;
+  color:var(--white);-webkit-text-stroke:3px var(--ink);
+  text-shadow:6px 6px 0 var(--ink);
+  margin-bottom:16px;
+}
+.cover h1 small{display:block;font-size:22px;letter-spacing:3px;margin-bottom:8px;color:var(--lemon);-webkit-text-stroke:2.5px var(--ink);text-shadow:4px 4px 0 var(--ink)}
+.cover p.lead{font-size:16px;font-weight:700;max-width:520px}
+.cover .stickers{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.cover .stickers .tag{font-size:14px;padding:5px 14px}
+.cover .stickers .tag:nth-child(1){background:var(--pink)}
+.cover .stickers .tag:nth-child(2){background:var(--mint)}
+.cover .stickers .tag:nth-child(3){background:var(--lemon)}
+.cover .stickers .tag:nth-child(4){background:var(--sky)}
+.cover .stickers .tag:nth-child(5){background:var(--lilac)}
+.mascot{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.mascot svg{width:230px;height:auto;filter:drop-shadow(6px 6px 0 rgba(43,37,64,.9));animation:float 3.6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-10px) rotate(1.5deg)}}
+.meta-row{
+  display:flex;flex-wrap:wrap;gap:18px;margin-top:26px;padding-top:18px;
+  border-top:3px dashed var(--ink);font-size:13px;font-weight:800;position:relative;z-index:2;
+}
+.meta-row span b{font-family:var(--font-num)}
+.sfx{
+  position:absolute;font-family:var(--font-num);font-weight:900;color:var(--white);
+  -webkit-text-stroke:2.5px var(--ink);text-shadow:4px 4px 0 var(--ink);
+  pointer-events:none;z-index:3;
+}
+.sfx.s1{top:26px;right:34px;font-size:30px;transform:rotate(12deg);color:var(--lemon)}
+.sfx.s2{bottom:26px;right:300px;font-size:24px;transform:rotate(-10deg);color:var(--pink)}
+.sfx.s3{top:120px;right:300px;font-size:22px;transform:rotate(8deg);color:var(--mint)}
+
+/* ---------- 数据边界 ---------- */
+.notice{
+  background:var(--lemon-soft);border:4px solid var(--ink);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:24px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:center;
+}
+.notice .mascot svg{width:120px;filter:drop-shadow(5px 5px 0 var(--ink))}
+.notice h3{font-size:20px;font-weight:900;margin-bottom:10px}
+.notice table{width:100%;border-collapse:collapse;font-size:14px;font-weight:700;margin-top:6px}
+.notice td{padding:7px 10px;border-bottom:2px dashed rgba(43,37,64,.25)}
+.notice tr:last-child td{border-bottom:none}
+.ok{color:#12A150;font-weight:900}
+.no{color:#E5484D;font-weight:900}
+.notice .warn{margin-top:12px;font-size:13px;font-weight:700;background:var(--white);border:3px solid var(--ink);border-radius:14px;padding:10px 14px}
+
+/* ---------- KPI ---------- */
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.kpi{
+  border:4px solid var(--ink);border-radius:20px;padding:18px 20px;box-shadow:var(--shadow-sm);
+  position:relative;overflow:hidden;transition:transform .18s;
+}
+.kpi:hover{transform:translate(-3px,-3px) rotate(-1deg)}
+.kpi:nth-child(1){background:var(--pink-soft)}
+.kpi:nth-child(2){background:var(--mint-soft)}
+.kpi:nth-child(3){background:var(--sky-soft)}
+.kpi:nth-child(4){background:var(--lemon-soft)}
+.kpi:nth-child(5){background:var(--lilac-soft)}
+.kpi:nth-child(6){background:var(--pink-soft)}
+.kpi .ico{position:absolute;right:14px;top:12px;font-size:26px;opacity:.9}
+.kpi .v{font-family:var(--font-num);font-size:40px;font-weight:900;line-height:1.1}
+.kpi .v small{font-size:18px}
+.kpi .k{font-size:14px;font-weight:800;margin-top:4px}
+.kpi .d{font-size:12px;font-weight:700;opacity:.72;margin-top:6px}
+
+/* ---------- 主题分布 ---------- */
+.topics-layout{display:grid;grid-template-columns:1.25fr .9fr;gap:22px;align-items:start}
+.topic-row{
+  display:grid;grid-template-columns:30px 26px 86px 1fr 76px;align-items:center;gap:10px;
+  padding:7px 10px;border-radius:14px;cursor:pointer;transition:background .15s,transform .15s;
+  border:3px solid transparent;
+}
+.topic-row:hover{background:var(--pink-soft);transform:translateX(4px)}
+.topic-row.active{background:var(--lemon-soft);border-color:var(--ink)}
+.topic-row .rank{font-family:var(--font-num);font-weight:900;font-size:14px;text-align:center;opacity:.6}
+.topic-row .emo{font-size:18px}
+.topic-row .name{font-weight:800;font-size:15px;white-space:nowrap}
+.bar-track{height:20px;background:rgba(43,37,64,.08);border:3px solid var(--ink);border-radius:999px;overflow:hidden}
+.bar-fill{height:100%;width:0;border-radius:999px;transition:width 1s cubic-bezier(.2,.9,.3,1)}
+.in .bar-fill{width:var(--w)}
+.topic-row .val{font-family:var(--font-num);font-weight:900;font-size:14px;text-align:right}
+.topic-row .val i{font-style:normal;opacity:.6;font-size:12px}
+.detail-panel{position:sticky;top:70px}
+.detail-panel .title{font-size:22px;font-weight:900;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.detail-panel .mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.detail-panel .mini div{background:var(--paper);border:3px solid var(--ink);border-radius:14px;padding:10px 12px}
+.detail-panel .mini b{display:block;font-family:var(--font-num);font-size:22px;font-weight:900}
+.detail-panel .mini span{font-size:12px;font-weight:800;opacity:.75}
+.detail-panel .note{margin-top:14px;font-size:14px;font-weight:700}
+
+/* ---------- 趋势 ---------- */
+.trend-card{padding:26px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px;font-size:13px;font-weight:800}
+.legend i{display:inline-block;width:14px;height:14px;border:3px solid var(--ink);border-radius:5px;margin-right:6px;vertical-align:-2px}
+.chart-scroll{overflow-x:auto;padding-bottom:6px}
+.grouped{display:flex;gap:22px;align-items:flex-end;height:270px;min-width:560px;padding:24px 6px 0}
+.grp{flex:1;display:flex;flex-direction:column;align-items:center;height:100%}
+.grp .bars{display:flex;gap:5px;align-items:flex-end;height:100%;width:100%;justify-content:center}
+.grp .b{width:26px;border:3px solid var(--ink);border-radius:8px 8px 3px 3px;position:relative;height:0;transition:height .9s cubic-bezier(.2,.9,.3,1)}
+.in .grp .b{height:calc(var(--v) / 21 * 100%)}
+.grp .b span{
+  position:absolute;top:-19px;left:50%;transform:translateX(-50%);
+  font-family:var(--font-num);font-size:11px;font-weight:900;
+}
+.grp .b.zero{height:6px !important;opacity:.35}
+.grp .lab{margin-top:10px;font-family:var(--font-num);font-size:13px;font-weight:900}
+.insight-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.insight{border:3px solid var(--ink);border-radius:16px;padding:14px 16px;font-size:14px;font-weight:700;background:var(--paper)}
+.insight b{display:block;font-size:16px;margin-bottom:4px}
+.insight:nth-child(1){background:var(--pink-soft)}
+.insight:nth-child(2){background:var(--mint-soft)}
+.insight:nth-child(3){background:var(--sky-soft)}
+
+/* 月度 */
+.months{display:flex;align-items:flex-end;gap:5px;height:130px;margin-top:18px}
+.months .m{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.months .m .mb{width:100%;max-width:20px;background:var(--sky);border:2.5px solid var(--ink);border-radius:6px 6px 2px 2px;height:0;transition:height .8s cubic-bezier(.2,.9,.3,1)}
+.in .months .m .mb{height:calc(var(--v) / 18 * 100%)}
+.months .m.peak .mb{background:var(--pink)}
+.months .m .ml{font-family:var(--font-num);font-size:9px;font-weight:800;margin-top:4px;opacity:.6;white-space:nowrap}
+
+/* ---------- 四格画像 ---------- */
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{
+  border:5px solid var(--ink);border-radius:26px;box-shadow:var(--shadow);padding:22px;
+  position:relative;overflow:hidden;min-height:300px;display:flex;flex-direction:column;
+}
+.panel:nth-child(1){background:var(--sky-soft);transform:rotate(-1deg)}
+.panel:nth-child(2){background:var(--pink-soft);transform:rotate(.8deg)}
+.panel:nth-child(3){background:var(--lilac-soft);transform:rotate(.6deg)}
+.panel:nth-child(4){background:var(--mint-soft);transform:rotate(-.8deg)}
+.panel::before{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(43,37,64,.08) 1.8px,transparent 2.2px);
+  background-size:14px 14px;pointer-events:none;
+}
+.panel .pno{
+  position:absolute;top:14px;right:16px;font-family:var(--font-num);font-weight:900;
+  font-size:44px;color:var(--white);-webkit-text-stroke:3px var(--ink);text-shadow:4px 4px 0 var(--ink);
+  line-height:1;z-index:2;
+}
+.panel h3{font-size:22px;font-weight:900;position:relative;z-index:2;margin-bottom:4px;padding-right:60px}
+.panel .ptag{font-size:13px;font-weight:800;opacity:.75;position:relative;z-index:2}
+.panel .pbody{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;margin-top:12px;position:relative;z-index:2;flex:1}
+.panel .pbody svg{width:118px;filter:drop-shadow(5px 5px 0 var(--ink))}
+.panel ul{list-style:none;font-size:14px;font-weight:700}
+.panel li{padding-left:20px;position:relative;margin-bottom:8px}
+.panel li::before{content:"✦";position:absolute;left:0;top:1px;color:var(--pink);font-size:13px}
+.panel .quote{
+  margin-top:auto;position:relative;z-index:2;background:var(--white);border:3px solid var(--ink);
+  border-radius:14px;padding:10px 14px;font-size:13px;font-weight:800;
+}
+.panel .quote::before{content:"“";font-family:var(--font-num);font-size:20px;line-height:0;vertical-align:-3px;margin-right:2px}
+
+/* ---------- 求职清单 ---------- */
+.jobs-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.btns{display:flex;gap:8px}
+.btn{
+  font-family:var(--font);font-size:13px;font-weight:800;cursor:pointer;color:var(--ink);
+  background:var(--white);border:3px solid var(--ink);border-radius:999px;padding:5px 14px;
+  box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s;
+}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.btn.on{background:var(--lemon)}
+.job-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.job{
+  border:3px solid var(--ink);border-radius:16px;padding:12px 14px;background:var(--paper);
+  display:flex;flex-direction:column;gap:6px;transition:transform .15s;
+}
+.job:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.job .top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;font-weight:800}
+.job .date{background:var(--ink);color:var(--lemon);border-radius:8px;padding:1px 8px;font-family:var(--font-num)}
+.job .digg{font-family:var(--font-num);opacity:.75}
+.job .who{font-size:13px;font-weight:900}
+.job .txt{font-size:13px;font-weight:700;opacity:.85;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.more-wrap{text-align:center;margin-top:18px}
+
+/* ---------- 音乐 ---------- */
+.music-grid{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center}
+.music-grid svg{width:190px;filter:drop-shadow(6px 6px 0 var(--ink))}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px}
+.pill{
+  border:3px solid var(--ink);border-radius:999px;padding:4px 14px;font-weight:900;
+  background:var(--white);box-shadow:3px 3px 0 var(--ink);font-size:14px;
+}
+.pill b{font-family:var(--font-num);font-size:12px;opacity:.6;margin-left:4px}
+.pill.big{font-size:20px;background:var(--pink)}
+.pill.mid{font-size:16px;background:var(--lemon-soft)}
+.pill.sm{font-size:13px;background:var(--mint-soft)}
+.music-note{font-size:14px;font-weight:800;background:var(--white);border:3px solid var(--ink);border-radius:14px;padding:12px 16px}
+
+/* ---------- 标签云 / 作者 ---------- */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.author{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:2px dashed rgba(43,37,64,.2);font-size:14px;font-weight:800}
+.author:last-child{border-bottom:none}
+.author .cnt{
+  font-family:var(--font-num);font-size:12px;background:var(--pink);border:2.5px solid var(--ink);
+  border-radius:8px;min-width:26px;text-align:center;padding:0 4px;
+}
+.author .sig{font-size:12px;opacity:.65;font-weight:700;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* ---------- 行为 ---------- */
+.donuts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.donut{display:flex;flex-direction:column;align-items:center;gap:10px}
+.donut svg{width:150px;height:150px;filter:drop-shadow(5px 5px 0 var(--ink))}
+.donut .dv{font-family:var(--font-num);font-size:26px;font-weight:900}
+.donut .dk{font-size:15px;font-weight:900}
+.donut .dd{font-size:13px;font-weight:700;opacity:.75}
+
+/* ---------- 结尾 ---------- */
+.outro{
+  background:linear-gradient(135deg,#E6F6FF 0%,#FFEBF2 100%);
+  border:5px solid var(--ink);border-radius:30px;box-shadow:11px 11px 0 var(--ink);
+  padding:32px;display:grid;grid-template-columns:170px 1fr;gap:26px;align-items:center;position:relative;overflow:hidden;
+}
+.outro::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(43,37,64,.08) 2px,transparent 2.4px);background-size:16px 16px;pointer-events:none}
+.outro svg{width:160px;filter:drop-shadow(6px 6px 0 var(--ink));position:relative;z-index:2}
+.outro .big{font-size:24px;font-weight:900;line-height:1.5;position:relative;z-index:2}
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px;position:relative;z-index:2}
+.next div{background:var(--white);border:3px solid var(--ink);border-radius:16px;padding:12px 14px;font-size:13px;font-weight:700}
+.next b{display:block;font-size:14px;margin-bottom:4px}
+footer{max-width:1080px;margin:40px auto 60px;padding:0 20px;font-size:12px;font-weight:700;opacity:.7;line-height:1.9}
+footer .src{border:3px dashed var(--ink);border-radius:16px;padding:14px 18px;opacity:1}
+#top{
+  position:fixed;right:22px;bottom:22px;z-index:110;width:52px;height:52px;border-radius:50%;
+  background:var(--lemon);border:4px solid var(--ink);box-shadow:var(--shadow-sm);
+  font-size:20px;font-weight:900;cursor:pointer;display:none;align-items:center;justify-content:center;
+  font-family:var(--font);color:var(--ink);
+}
+#top.show{display:flex}
+
+@media (max-width:860px){
+  .cover-grid,.topics-layout,.music-grid,.two-col,.panels,.job-list,.outro{grid-template-columns:1fr}
+  .kpi-grid,.insight-row,.donuts,.next{grid-template-columns:1fr 1fr}
+  .cover h1{font-size:36px}
+  .notice{grid-template-columns:1fr}
+  .notice .mascot{display:none}
+  .detail-panel{position:static}
+  .sfx{display:none}
+  .outro{grid-template-columns:1fr;text-align:center}
+  .outro svg{margin:0 auto}
+}
+@media (max-width:520px){
+  .kpi-grid,.insight-row,.donuts,.next{grid-template-columns:1fr}
+  .topic-row{grid-template-columns:24px 22px 74px 1fr 64px;gap:6px}
+  .sec-head h2{font-size:24px}
+}
+</style>
+</head>
+<body>
+<div class="bg-dots"></div>
+<div class="progress" id="progress"></div>
+
+<nav class="stickers">
+  <a href="#kpi">数据</a>
+  <a href="#topics">主题</a>
+  <a href="#trend">变化</a>
+  <a href="#persona">画像</a>
+  <a href="#jobs">秋招</a>
+  <a href="#behavior">习惯</a>
+</nav>
+
+<!-- ============ 封面 ============ -->
+<header class="cover">
+  <div class="cover-card">
+    <span class="sfx s1">ゴゴゴ</span>
+    <span class="sfx s2">咚!</span>
+    <span class="sfx s3">✦</span>
+    <div class="ribbon">抖音研究报告 <b>VOL.01</b> · 收藏夹人格图鉴</div>
+    <div class="cover-grid">
+      <div>
+        <h1><small>口dark迷ag 的</small>收藏夹<br>人格图鉴</h1>
+        <p class="lead">基于 <span class="hl">236 条收藏</span>、跨 <span class="hl">34 个月</span>的行为数据，从「你存了什么」反推「你是谁」。</p>
+        <div class="stickers">
+          <span class="tag">27 届秋招中</span>
+          <span class="tag">抽象音乐鉴赏家</span>
+          <span class="tag">只藏不赞</span>
+          <span class="tag">不追账号</span>
+          <span class="tag">社恐但想社交</span>
+        </div>
+      </div>
+      <div class="mascot" id="mascotCover"></div>
+    </div>
+    <div class="meta-row">
+      <span>抖音号 <b>2123012904</b></span>
+      <span>签名「别问，问就是为了原石」</span>
+      <span>数据周期 <b>2024-03 ~ 2026-12</b></span>
+      <span>生成时间 <b id="genAt"></b></span>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 数据边界 ============ -->
+<section id="notice" class="reveal">
+  <div class="notice">
+    <div class="mascot" id="mascotNotice"></div>
+    <div>
+      <h3>先说清楚：这份报告只看你「收藏」的那一半</h3>
+      <table>
+        <tr><td>收藏夹</td><td><span class="ok">✔ 有接口，已全量拉取</span></td></tr>
+        <tr><td>浏览历史</td><td><span class="no">✘ 官方 CLI v1.0.12 无此命令</span></td></tr>
+        <tr><td>点赞列表</td><td><span class="no">✘ 无</span></td></tr>
+        <tr><td>推荐流</td><td><span class="no">✘ 无</span></td></tr>
+      </table>
+      <div class="warn">⚠️ 两个偏差要记住：① 收藏是「我认为值得留存」的东西，比浏览更能反映价值观，但会<b>低估纯消遣型内容</b>——你刷到哈哈一笑就划走的，这里完全看不到；② 接口返回了 414 个收藏 ID，其中只有 <b>236 条带详情（返回率 57%）</b>，缺的 178 条拿不到内容，分类可能有轻微偏移。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KPI ============ -->
+<section id="kpi">
+  <div class="sec-head reveal">
+    <span class="ep-no">第 1 话</span>
+    <h2>硬数据</h2>
+    <span class="sub">六个数字，先把底摸清</span>
+  </div>
+  <div class="kpi-grid" id="kpiGrid"></div>
+</section>
+
+<!-- ============ 主题分布 ============ -->
+<section id="topics">
+  <div class="sec-head reveal">
+    <span class="ep-no">第 2 话</span>
+    <h2>你收藏了什么</h2>
+    <span class="sub">15 个主题，点一条看它的互动特征</span>
+  </div>
+  <div class="topics-layout">
+    <div class="card reveal" id="topicCard"></div>
+    <div class="detail-panel reveal">
+      <div class="card" id="topicDetail"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 趋势 ============ -->
+<section id="trend">
+  <div class="sec-head reveal">
+    <span class="ep-no">第 3 话</span>
+    <h2>兴趣重心在漂移</h2>
+    <span class="sub">按半年看四大主题的收藏量</span>
+  </div>
+  <div class="card trend-card reveal" id="trendCard">
+    <div class="legend" id="legend"></div>
+    <div class="chart-scroll"><div class="grouped" id="grouped"></div></div>
+    <div class="insight-row" id="insights"></div>
+  </div>
+  <div class="card reveal" style="margin-top:22px">
+    <h3 style="font-size:20px;font-weight:900">收藏量按月：越存越多</h3>
+    <p style="font-size:14px;font-weight:700;opacity:.78">2024 年每月只有 1~4 条，2025-09 开始爆发，<span class="hl">2026-11 达到峰值 18 条</span>。收藏夹是滚动的，只留新内容。</p>
+    <div class="months" id="months"></div>
+  </div>
+</section>
+
+<!-- ============ 四格画像 ============ -->
+<section id="persona">
+  <div class="sec-head reveal">
+    <span class="ep-no">第 4 话</span>
+    <h2>四格画像</h2>
+    <span class="sub">每格都有证据，不是凭空猜</span>
+  </div>
+  <div class="panels" id="panels"></div>
+</section>
+
+<!-- ============ 秋招清单 ============ -->
+<section id="jobs">
+  <div class="sec-head reveal">
+    <span class="ep-no">第 5 话</span>
+    <h2>秋招信息清单</h2>
+    <span class="sub">31 条求职类收藏，2026 下半年占了 21 条</span>
+  </div>
+  <div class="card reveal">
+    <div class="jobs-head">
+      <div style="font-size:14px;font-weight:800">从「27 届秋招 offer 揭秘」到「北邮集电课题组去向」，你存的是一整套信息渠道。</div>
+      <div class="btns">
+        <button class="btn on" data-sort="time">按时间</button>
+        <button class="btn" data-sort="digg">按点赞</button>
+      </div>
+    </div>
+    <div class="job-list" id="jobList"></div>
+    <div class="more-wrap"><button class="btn" id="jobMore">看全部 31 条</button></div>
+  </div>
+</section>
+
+<!-- ============ 音乐 ============ -->
+<section id="music">
+  <div class="sec-head reveal">
+    <span class="ep-no">第 6 话</span>
+    <h2>最大兴趣：音乐，而且你会唱</h2>
+    <span class="sub">44 条，占 18.6%，所有主题里最多</span>
+  </div>
+  <div class="card reveal">
+    <div class="music-grid">
+      <div id="mascotMusic"></div>
+      <div>
+        <p style="font-size:16px;font-weight:800">你收藏的不是「听歌」，是<span class="hl">「怎么唱」</span>——清唱、弹唱、唱法、校园歌手大赛。合理推测你自己会弹吉他或唱歌。</p>
+        <div class="pills" id="musPills"></div>
+        <div class="music-note">
+          歌手口味很特别：<b>那艺娜 ×9、爱如火 ×3、乌兰图雅 ×3</b> 是「抽象音乐」流派；<b>单依纯、魏如萱、陶喆、林俊杰</b> 是正经唱功。两者混着来——你喜欢的是「认真唱歌但很好笑」的那类内容。<br>
+          收藏了两次的作者 <b>懒猫徒手健身</b>，签名直接写着「健身｜弹唱｜抽象」。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 标签 / 作者 ============ -->
+<section id="tags">
+  <div class="sec-head reveal">
+    <span class="ep-no">第 7 话</span>
+    <h2>标签与作者</h2>
+    <span class="sub">高频标签 Top 28 · 收藏最多的作者</span>
+  </div>
+  <div class="two-col">
+    <div class="card reveal">
+      <h3 style="font-size:18px;font-weight:900;margin-bottom:12px">高频标签</h3>
+      <div class="pills" id="tagPills"></div>
+    </div>
+    <div class="card reveal">
+      <h3 style="font-size:18px;font-weight:900;margin-bottom:6px">收藏最多的作者</h3>
+      <p style="font-size:13px;font-weight:700;opacity:.72;margin-bottom:8px">最高只有 3 条——你几乎不追任何账号。</p>
+      <div id="authorList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 行为 ============ -->
+<section id="behavior">
+  <div class="sec-head reveal">
+    <span class="ep-no">第 8 话</span>
+    <h2>你的收藏习惯</h2>
+    <span class="sub">三个比例，画出你的使用方式</span>
+  </div>
+  <div class="card reveal">
+    <div class="donuts" id="donuts"></div>
+  </div>
+</section>
+
+<!-- ============ 结尾 ============ -->
+<section id="outro" class="reveal">
+  <div class="outro">
+    <div id="mascotOutro"></div>
+    <div>
+      <div class="big">一个正在秋招的 <span class="hl">2027 届计算机研究生</span>：<br>理性上高度聚焦 AI / 产品 / 算法方向的职业发展，<br>感性上靠「认真唱歌但很抽象」的内容解压。</div>
+      <div class="next">
+        <div><b>① 补齐缺失的 178 条</b>用 <code>video text</code> 逐条提口播文案（要发 178 次请求，限速跑几分钟），能补回内容主题。</div>
+        <div><b>② 导出完整明细</b>把这份画像 + 236 条分类明细做成表格，你留着慢慢翻。</div>
+        <div><b>③ 秋招信息整理</b>你存的 offer 薪资、面试技巧、AI 方向内容，可以按方向整理成一份可执行的清单。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="src">
+    <b>数据来源</b>：抖音开放平台官方 CLI <code>douyin-open-cli v1.0.12</code>，通过手机扫码授权，权限范围仅 3 个只读 scope（<code>user_info</code> / <code>user.video.list.info</code> / <code>user.video.engagement.records</code>），无任何写入能力。<br>
+    <b>统计口径</b>：收藏时间按分页游标在页内均分近似；主题分类基于文案、标题、作者昵称与签名的关键词匹配（关键词表见脚本）；互动数据取接口返回的点赞 / 评论 / 收藏 / 分享四个字段，<b>接口不含播放量与完播率</b>。<br>
+    <b>免责声明</b>：画像为基于行为数据的推断，仅供参考与娱乐，不代表你的真实人格。
+  </div>
+</footer>
+
+<button id="top">↑</button>
+
+<script src="data.js"></script>
+<script>
+
+/* ================= Q 版角色（纯 SVG 手绘） ================= */
+function chibi(o){
+  const hair = o.hair || '#5B4636';
+  const shirt = o.shirt || '#FF8FB1';
+  const skin = '#FFE9D8';
+  const ink = '#2B2540';
+  const armR = o.armR || 'down';
+  const rightArm = armR === 'up'
+    ? `<path d="M138 176 Q160 160 164 132" stroke="${ink}" stroke-width="15" stroke-linecap="round" fill="none"/>
+       <path d="M138 176 Q160 160 164 132" stroke="${shirt}" stroke-width="8" stroke-linecap="round" fill="none"/>
+       <circle cx="165" cy="126" r="9" fill="${skin}" stroke="${ink}" stroke-width="4"/>`
+    : `<path d="M138 176 Q160 194 156 218" stroke="${ink}" stroke-width="15" stroke-linecap="round" fill="none"/>
+       <path d="M138 176 Q160 194 156 218" stroke="${shirt}" stroke-width="8" stroke-linecap="round" fill="none"/>
+       <circle cx="156" cy="222" r="9" fill="${skin}" stroke="${ink}" stroke-width="4"/>`;
+  return `<svg viewBox="0 0 200 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Q版角色">
+  <path d="M36 100 Q28 38 100 30 Q172 38 164 100 Q170 152 152 168 Q152 122 142 106 L58 106 Q48 122 48 168 Q30 152 36 100Z" fill="${hair}" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M62 170 Q60 210 57 234 L143 234 Q140 210 138 170 Q100 186 62 170Z" fill="${shirt}" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M62 176 Q40 194 44 218" stroke="${ink}" stroke-width="15" stroke-linecap="round" fill="none"/>
+  <path d="M62 176 Q40 194 44 218" stroke="${shirt}" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <circle cx="44" cy="222" r="9" fill="${skin}" stroke="${ink}" stroke-width="4"/>
+  ${rightArm}
+  <rect x="88" y="146" width="24" height="24" rx="9" fill="${skin}" stroke="${ink}" stroke-width="4"/>
+  <ellipse cx="100" cy="100" rx="60" ry="55" fill="${skin}" stroke="${ink}" stroke-width="4"/>
+  <path d="M40 96 Q36 42 100 38 Q164 42 160 96 Q150 68 132 74 Q124 58 108 78 Q96 60 80 80 Q62 64 52 92 Q46 96 40 96Z" fill="${hair}" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/>
+  ${o.acc || ''}
+  <ellipse cx="78" cy="108" rx="9" ry="12" fill="${ink}"/>
+  <circle cx="81" cy="103" r="3.6" fill="#fff"/>
+  <ellipse cx="122" cy="108" rx="9" ry="12" fill="${ink}"/>
+  <circle cx="125" cy="103" r="3.6" fill="#fff"/>
+  <ellipse cx="63" cy="125" rx="10" ry="6" fill="#FF9DB8" opacity=".75"/>
+  <ellipse cx="137" cy="125" rx="10" ry="6" fill="#FF9DB8" opacity=".75"/>
+  ${o.mouth || `<path d="M92 129 Q100 139 108 129" fill="none" stroke="${ink}" stroke-width="4" stroke-linecap="round"/>`}
+  ${o.prop || ''}
+</svg>`;
+}
+const PROPS = {
+  phone: `<g transform="rotate(-14 148 196)">
+    <rect x="130" y="166" width="36" height="58" rx="9" fill="#2B2540"/>
+    <rect x="134" y="171" width="28" height="46" rx="5" fill="#7DB9FF"/>
+    <circle cx="148" cy="194" r="7" fill="#fff"/>
+    <path d="M144 192 l4 4 l5 -6" stroke="#FF8FB1" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M178 150 l5 10 l10 3 l-10 3 l-5 10 l-5 -10 l-10 -3 l10 -3z" fill="#FFD25E" stroke="#2B2540" stroke-width="2.5" stroke-linejoin="round"/>`,
+  mic: `<g transform="rotate(18 56 196)">
+    <rect x="50" y="170" width="14" height="44" rx="7" fill="#2B2540"/>
+    <circle cx="57" cy="164" r="15" fill="#B9A2FF" stroke="#2B2540" stroke-width="4"/>
+  </g>
+  <text x="158" y="66" font-size="30" fill="#FF8FB1" stroke="#2B2540" stroke-width="2" font-family="Arial">♪</text>
+  <text x="18" y="86" font-size="24" fill="#FFD25E" stroke="#2B2540" stroke-width="2" font-family="Arial">♫</text>`,
+  resume: `<g transform="rotate(-8 54 196)">
+    <rect x="32" y="168" width="46" height="58" rx="6" fill="#fff" stroke="#2B2540" stroke-width="4"/>
+    <line x1="41" y1="183" x2="69" y2="183" stroke="#2B2540" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="41" y1="195" x2="69" y2="195" stroke="#2B2540" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="41" y1="207" x2="58" y2="207" stroke="#2B2540" stroke-width="3.5" stroke-linecap="round"/>
+  </g>`,
+  warn: `<g transform="rotate(10 150 180)">
+    <path d="M150 148 L176 196 L124 196Z" fill="#FFD25E" stroke="#2B2540" stroke-width="4" stroke-linejoin="round"/>
+    <line x1="150" y1="166" x2="150" y2="180" stroke="#2B2540" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="150" cy="188" r="2.6" fill="#2B2540"/>
+  </g>`,
+  heart: `<path d="M150 168 q-14 -18 -26 -4 q-10 14 26 36 q36 -22 26 -36 q-12 -14 -26 4z" fill="#FF8FB1" stroke="#2B2540" stroke-width="4" stroke-linejoin="round"/>`,
+  box: `<g transform="rotate(6 150 196)">
+    <rect x="126" y="176" width="50" height="40" rx="6" fill="#6FD6B8" stroke="#2B2540" stroke-width="4"/>
+    <line x1="126" y1="190" x2="176" y2="190" stroke="#2B2540" stroke-width="4"/>
+    <circle cx="151" cy="190" r="5" fill="#FFD25E" stroke="#2B2540" stroke-width="3"/>
+  </g>`
+};
+const ACC = {
+  headphones: `<path d="M36 102 Q34 30 100 30 Q166 30 164 102" fill="none" stroke="#FF8FB1" stroke-width="9" stroke-linecap="round"/>
+    <rect x="24" y="90" width="18" height="30" rx="8" fill="#FF8FB1" stroke="#2B2540" stroke-width="4"/>
+    <rect x="158" y="90" width="18" height="30" rx="8" fill="#FF8FB1" stroke="#2B2540" stroke-width="4"/>`,
+  glasses: `<g fill="rgba(255,255,255,.35)" stroke="#2B2540" stroke-width="4">
+    <rect x="58" y="96" width="40" height="26" rx="9"/>
+    <rect x="102" y="96" width="40" height="26" rx="9"/>
+    <line x1="98" y1="108" x2="102" y2="108"/>
+  </g>`,
+  cap: `<path d="M40 84 Q44 34 100 32 Q156 34 160 84 Z" fill="#7DB9FF" stroke="#2B2540" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M36 84 Q100 70 172 88 Q150 96 100 92 Q60 92 36 84Z" fill="#5FA4F0" stroke="#2B2540" stroke-width="4" stroke-linejoin="round"/>`,
+  ahoge: `<path d="M100 38 Q92 12 116 8 Q104 18 108 38Z" fill="#5B4636" stroke="#2B2540" stroke-width="4" stroke-linejoin="round"/>`
+};
+
+/* ================= 渲染 ================= */
+const $ = s => document.querySelector(s);
+const EMO = {
+  '音乐翻唱':'🎤','求职升学':'💼','其他':'📦','搞笑抽象':'😂','校园日常':'🏫','情感社交':'💬',
+  '穿搭潮流':'👟','AI科技':'🤖','萌宠二次元':'🐾','户外生活':'🏕️','职场打工':'🍜',
+  '舞蹈卡点':'💃','游戏电竞':'🎮','娱乐吃瓜':'🍿','保险理财':'💰'
+};
+const PALETTE = ['#FF8FB1','#6FD6B8','#7DB9FF','#FFD25E','#B9A2FF','#FFB38A','#FF9EC7','#8FD3FF','#A5E6A0','#FFC978','#C7B5FF','#FF9E9E','#8EE0D0','#FFD9A0','#B8C7FF'];
+
+/* --- 角色 --- */
+$('#mascotCover').innerHTML = chibi({hair:'#4A3B5C', shirt:'#FF8FB1', acc:ACC.ahoge, prop:PROPS.phone});
+$('#mascotNotice').innerHTML = chibi({hair:'#7A5236', shirt:'#FFD25E', prop:PROPS.warn, mouth:'<ellipse cx="100" cy="132" rx="6" ry="7" fill="#2B2540"/>'});
+$('#mascotMusic').innerHTML = chibi({hair:'#3F3A52', shirt:'#B9A2FF', acc:ACC.headphones, prop:PROPS.mic, mouth:'<path d="M90 126 Q100 146 110 126 Z" fill="#FF8FB1" stroke="#2B2540" stroke-width="4" stroke-linejoin="round"/>'});
+$('#mascotOutro').innerHTML = chibi({hair:'#5B4636', shirt:'#6FD6B8', armR:'up', prop:PROPS.heart});
+$('#genAt').textContent = DATA.meta.generated_at;
+
+/* --- KPI --- */
+const K = DATA.kpi;
+const kpis = [
+  {ico:'⭐', v:`${K.items}`, u:'条', k:'收藏总数', d:`414 个 ID 中返回详情 ${DATA.meta.return_rate}%`},
+  {ico:'👤', v:`${K.authors}`, u:'位', k:'收藏涉及的作者', d:`${K.unique_author_pct}% 不重复，几乎不追账号`},
+  {ico:'🙈', v:`${K.no_digged_pct}`, u:'%', k:'只收藏没点赞', d:`236 条里只有 ${K.digged_n} 条点过赞`},
+  {ico:'🔁', v:`${K.share_ratio}`, u:'', k:'分享/点赞比（中位数）', d:'高于纯娱乐内容（通常 0.05~0.1）'},
+  {ico:'🆕', v:`${K.recent_pub_pct}`, u:'%', k:'内容发布于 2025~2026', d:'收藏夹是滚动的，不留旧内容'},
+  {ico:'📈', v:`${K.peak_month_n}`, u:'条', k:`${K.peak_month} 收藏峰值`, d:`跨 ${K.months_covered} 个月，2024 年每月仅 1~4 条`},
+];
+$('#kpiGrid').innerHTML = kpis.map(x=>`
+  <div class="kpi reveal">
+    <span class="ico">${x.ico}</span>
+    <div class="v">${x.v}<small>${x.u}</small></div>
+    <div class="k">${x.k}</div>
+    <div class="d">${x.d}</div>
+  </div>`).join('');
+
+/* --- 主题分布 --- */
+const maxCat = DATA.cats[0].count;
+$('#topicCard').innerHTML = DATA.cats.map((c,i)=>`
+  <div class="topic-row" data-i="${i}">
+    <span class="rank">${i+1}</span>
+    <span class="emo">${EMO[c.name]||'✨'}</span>
+    <span class="name">${c.name}</span>
+    <span class="bar-track"><span class="bar-fill" style="--w:${c.count/maxCat*100}%;background:${PALETTE[i%PALETTE.length]}"></span></span>
+    <span class="val">${c.count} <i>${c.pct}%</i></span>
+  </div>`).join('');
+
+function renderDetail(i){
+  const c = DATA.cats[i], s = DATA.cat_stats[i];
+  const ratioNote = s.share_ratio >= 0.3
+    ? '分享/点赞比偏高——这类内容你更愿意转发给别人。'
+    : s.share_ratio <= 0.15
+      ? '分享/点赞比偏低——偏「自己看看就好」的消遣型。'
+      : '分享/点赞比中等，属于「值得留一下」的类型。';
+  $('#topicDetail').innerHTML = `
+    <div class="title"><span>${EMO[c.name]||'✨'}</span><span>${c.name}</span></div>
+    <div style="font-size:14px;font-weight:800;opacity:.78">${c.count} 条收藏 · 占 ${c.pct}% · 排名 第 ${i+1}</div>
+    <div class="mini">
+      <div><b>${s.med_digg.toLocaleString()}</b><span>点赞中位数</span></div>
+      <div><b>${s.med_share.toLocaleString()}</b><span>分享中位数</span></div>
+      <div><b>${s.share_ratio}</b><span>分享/点赞比</span></div>
+      <div><b>${s.digged_pct}%</b><span>收藏时点过赞</span></div>
+    </div>
+    <div class="note">${ratioNote}</div>`;
+}
+renderDetail(0);
+$('#topicCard').addEventListener('click', e=>{
+  const row = e.target.closest('.topic-row');
+  if(!row) return;
+  document.querySelectorAll('.topic-row').forEach(r=>r.classList.remove('active'));
+  row.classList.add('active');
+  renderDetail(+row.dataset.i);
+});
+document.querySelector('.topic-row').classList.add('active');
+
+/* --- 趋势 --- */
+const SERIES = [
+  {k:'求职升学', c:'#7DB9FF'},
+  {k:'音乐翻唱', c:'#FF8FB1'},
+  {k:'搞笑抽象', c:'#FFD25E'},
+  {k:'校园日常', c:'#6FD6B8'},
+  {k:'其他', c:'#D9D3E8'}
+];
+$('#legend').innerHTML = SERIES.map(s=>`<span><i style="background:${s.c}"></i>${s.k}</span>`).join('');
+$('#grouped').innerHTML = DATA.trend.map(t=>`
+  <div class="grp">
+    <div class="bars">${SERIES.map(s=>{
+      const v = t[s.k]||0;
+      return `<div class="b ${v===0?'zero':''}" style="--v:${v};background:${s.c}" title="${s.k} ${t.h}: ${v}"><span>${v||''}</span></div>`;
+    }).join('')}</div>
+    <div class="lab">${t.h}</div>
+  </div>`).join('');
+$('#insights').innerHTML = `
+  <div class="insight"><b>求职升学：4 → 21</b>2026 上半年只有 4 条，下半年暴涨到 21 条，占该半年全部收藏的 27.6%。这是最确定的变化信号。</div>
+  <div class="insight"><b>校园日常：2026H1 达峰 13 条</b>然后回落到 8 条——毕业前的校园内容正在从「日常」变成「怀念」。</div>
+  <div class="insight"><b>音乐翻唱：2025H2 峰值 13 条</b>此后稳定在 7~12 条，是唯一一个全程没掉过的主题，属于长期底色。</div>`;
+
+/* --- 月度 --- */
+$('#months').innerHTML = DATA.months.map(m=>{
+  const peak = m.m === K.peak_month;
+  return `<div class="m ${peak?'peak':''}" title="${m.m}: ${m.c} 条">
+    <div class="mb" style="--v:${m.c}"></div>
+    <div class="ml">${m.m.slice(5)}</div>
+  </div>`;
+}).join('');
+
+/* --- 四格画像 --- */
+const panels = [
+  {
+    no:'01', title:'身份：2027 届，正在秋招', ptag:'求职升学 31 条 · 68% 集中在 2026 下半年',
+    mascot: chibi({hair:'#3F3A52', shirt:'#7DB9FF', acc:ACC.glasses, prop:PROPS.resume}),
+    li:[
+      '「27 届秋招最新 offer 和薪资揭秘」「秋招百天 持续爆炸」',
+      '腾讯 AI 产品实习、华为校招非技术岗、字节校招离职感言',
+      '面试技巧、改简历、一二三面、HR 面',
+      'Qwen 大模型演进、Agent 技术栈、具身智能 MuJoCo',
+      '清华 / 北大 / 上交 / 北邮 / 西电 / 杭电的就业去向榜单'
+    ],
+    quote:'方向在 AI 产品 / Agent / 大模型 / 算法 之间，IC 与嵌软也在关注范围内。'
+  },
+  {
+    no:'02', title:'音乐：最大兴趣，而且你会唱', ptag:'音乐翻唱 44 条 · 占 18.6%',
+    mascot: chibi({hair:'#7A5236', shirt:'#FF8FB1', acc:ACC.headphones, prop:PROPS.mic}),
+    li:[
+      '#那艺娜 ×9、#爱如火 ×3、#乌兰图雅 ×3 —— 抽象音乐流派',
+      '#无声卡清唱、#校园歌手大赛、#吉他弹唱 —— 都在「怎么唱」',
+      '歌手：单依纯、魏如萱、陶喆、林俊杰',
+      '收藏两次的作者：懒猫徒手健身（签名：健身｜弹唱｜抽象）'
+    ],
+    quote:'你收藏的不是「听歌」，是「怎么唱」。合理推测你自己会弹吉他或唱歌。'
+  },
+  {
+    no:'03', title:'情绪：解压 + 社交焦虑', ptag:'搞笑抽象 29 条 + 情感社交 15 条 = 18.7%',
+    mascot: chibi({hair:'#4A3B5C', shirt:'#B9A2FF', prop:PROPS.heart, mouth:'<path d="M94 132 Q100 136 106 132" fill="none" stroke="#2B2540" stroke-width="4" stroke-linecap="round"/>'}),
+    li:[
+      '关键词很集中：社恐、ISFJ、回避型、搭讪、inmyfeelings',
+      '收藏两次的作者「摆烂咸鱼」：isfj 社恐，挑战搭讪 999 个人',
+      '搞笑抽象的分享/点赞比 0.41，是所有主题里最高的',
+      '情感社交点赞中位数 7.7 万——偶尔被爆款击中'
+    ],
+    quote:'用抽象内容解压，同时对社交有焦虑。这两类加起来是同一件事。'
+  },
+  {
+    no:'04', title:'习惯：囤积型，不追账号', ptag:'227 个作者 / 236 条收藏',
+    mascot: chibi({hair:'#5B4636', shirt:'#6FD6B8', acc:ACC.cap, prop:PROPS.box}),
+    li:[
+      '96.2% 的作者不重复 —— 完全靠算法推荐，兴趣广但浅',
+      '60.6% 的收藏只藏没赞 —— 典型「以后可能有用」的囤积型',
+      '85.6% 的收藏视频发布于 2025~2026 —— 收藏夹是滚动的',
+      '收藏最多的一位作者也只有 3 条'
+    ],
+    quote:'收藏 = 「以后可能有用」，但当下不表态。'
+  }
+];
+$('#panels').innerHTML = panels.map(p=>`
+  <div class="panel reveal">
+    <span class="pno">${p.no}</span>
+    <h3>${p.title}</h3>
+    <div class="ptag">${p.ptag}</div>
+    <div class="pbody">
+      <div>${p.mascot}</div>
+      <ul>${p.li.map(x=>`<li>${x}</li>`).join('')}</ul>
+    </div>
+    <div class="quote">${p.quote}</div>
+  </div>`).join('');
+
+/* --- 求职清单 --- */
+let jobSort = 'time', jobShow = 8;
+function renderJobs(){
+  const list = [...DATA.jobs].sort((a,b)=> jobSort==='time'
+    ? (b.date.localeCompare(a.date))
+    : (b.digg - a.digg));
+  $('#jobList').innerHTML = list.slice(0, jobShow).map(j=>`
+    <div class="job">
+      <div class="top"><span class="date">${j.date}</span><span class="digg">♥ ${j.digg.toLocaleString()}</span></div>
+      <div class="who">${j.nick}</div>
+      <div class="txt">${j.text}</div>
+    </div>`).join('');
+  $('#jobMore').textContent = jobShow >= DATA.jobs.length ? '收起' : `看全部 ${DATA.jobs.length} 条`;
+  $('#jobMore').style.display = DATA.jobs.length > 8 ? '' : 'none';
+}
+renderJobs();
+document.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('[data-sort]').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');
+  jobSort = b.dataset.sort;
+  renderJobs();
+}));
+$('#jobMore').addEventListener('click',()=>{
+  jobShow = jobShow >= DATA.jobs.length ? 8 : DATA.jobs.length;
+  renderJobs();
+});
+
+/* --- 音乐标签 --- */
+function pillSize(c, max){
+  if(c >= max*0.7) return 'big';
+  if(c >= max*0.3) return 'mid';
+  return 'sm';
+}
+const musMax = DATA.mus_tags[0].c;
+$('#musPills').innerHTML = DATA.mus_tags.map(t=>
+  `<span class="pill ${pillSize(t.c,musMax)}">#${t.t}<b>${t.c}</b></span>`).join('');
+
+/* --- 标签 / 作者 --- */
+const tagMax = DATA.tags[0].c;
+$('#tagPills').innerHTML = DATA.tags.map(t=>
+  `<span class="pill ${pillSize(t.c,tagMax)}">#${t.t}<b>${t.c}</b></span>`).join('');
+$('#authorList').innerHTML = DATA.authors.map(a=>`
+  <div class="author">
+    <span class="cnt">${a.c}</span>
+    <span>${a.n}</span>
+    <span class="sig">${a.sig}</span>
+  </div>`).join('');
+
+/* --- 环形图 --- */
+function donut(pct, color, label){
+  const r = 56, c = 2*Math.PI*r;
+  const dash = c*pct/100;
+  return `<svg viewBox="0 0 150 150">
+    <circle cx="75" cy="75" r="${r}" fill="#fff" stroke="#2B2540" stroke-width="4"/>
+    <circle cx="75" cy="75" r="${r}" fill="none" stroke="rgba(43,37,64,.10)" stroke-width="20"/>
+    <circle cx="75" cy="75" r="${r}" fill="none" stroke="${color}" stroke-width="20"
+      stroke-dasharray="${dash} ${c-dash}" stroke-linecap="butt"
+      transform="rotate(-90 75 75)"/>
+    <circle cx="75" cy="75" r="${r}" fill="none" stroke="#2B2540" stroke-width="4"/>
+    <text x="75" y="82" text-anchor="middle" font-size="26" font-weight="900" font-family="Arial Rounded MT Bold, Arial" fill="#2B2540">${pct}%</text>
+  </svg>`;
+}
+$('#donuts').innerHTML = `
+  <div class="donut">${donut(K.unique_author_pct,'#FF8FB1')}<div class="dk">作者不重复</div><div class="dd">227 位作者 / 236 条收藏<br>完全靠算法推荐，不追账号</div></div>
+  <div class="donut">${donut(K.no_digged_pct,'#FFD25E')}<div class="dk">只藏不赞</div><div class="dd">只有 ${K.digged_n} 条点过赞<br>收藏 = 「以后可能有用」</div></div>
+  <div class="donut">${donut(K.recent_pub_pct,'#6FD6B8')}<div class="dk">近两年新内容</div><div class="dd">2025 年 80 条 + 2026 年 122 条<br>收藏夹滚动，不留旧的</div></div>`;
+
+/* ================= 交互 ================= */
+const io = new IntersectionObserver(es=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+window.addEventListener('scroll',()=>{
+  const h = document.documentElement;
+  const p = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+  $('#progress').style.width = (p*100)+'%';
+  $('#top').classList.toggle('show', h.scrollTop > 500);
+},{passive:true});
+$('#top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
